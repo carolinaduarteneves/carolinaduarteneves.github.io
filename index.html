@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Carolina Duarte Neves | Portfólio</title>
+  </head>
+
+  <body>
+    <div class="efeito-de-luz"></div>
+
+    <nav class="navegacao">
+      <ul class="menu">
+        <li>
+          <a href="#inicio" class="menu-link">Início</a>
+        </li>
+        <li>
+          <a href="#sobre" class="menu-link">Sobre</a>
+        </li>
+        <li>
+          <a href="#habilidades" class="menu-link">Habilidades</a>
+        </li>
+        <li>
+          <a href="#projetos" class="menu-link">Projetos</a>
+        </li>
+        <li>
+          <a href="#contato" class="menu-link">Contato</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+      <img
+        src="./images/carolina-foto.png"
+        alt="Foto profissional de Carolina Duarte Neves"
+        class="foto-perfil"
+      />
+      <h1>Carolina Duarte Neves</h1>
+      <p class="cabecalho-sub-titulo">Desenvolvedora Web em Formação</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+      <h2 class="sobre-titulo">Sobre Mim</h2>
+      <div class="sobre-caixa">
+        <p class="sobre-paragrafo">
+          Seja bem-vindo(a) ao meu portfólio! Sou Carolina Duarte Neves,
+          desenvolvedora web em formação e entusiasta do universo tecnológico.
+          Atualmente, estou em formação na área de desenvolvimento web pelo
+          SENAI e iniciando minha graduação em Sistemas de Informação pela
+          Universidade Federal de Santa Catarina. Neste espaço, você encontrará
+          alguns dos conhecimentos que venho construindo ao longo da minha
+          jornada. Fique à vontade para explorar e, se desejar, entre em
+          contato!
+        </p>
+      </div>
+    </section>
+
+<section class="habilidades" id="habilidades">
+  <button class="seta" onclick="anterior()">❮</button>
+
+  <div class="habilidades-conteudo">
+    <div class="tela ativa" id="tecnicas">
+      <h2 class="habilidades-titulo">Habilidades Técnicas</h2>
+      <div class="caixa">HTML, CSS e JavaScript</div>
+      <div class="caixa">Git e GitHub</div>
+      <div class="caixa">Lógica de Programação</div>
+      <div class="caixa">Responsividade</div>
+    </div>
+
+    <div class="tela" id="comportamentais">
+      <h2 class="habilidades-titulo">Habilidades Comportamentais</h2>
+      <div class="caixa">Comunicação</div>
+      <div class="caixa">Trabalho em equipe</div>
+      <div class="caixa">Organização</div>
+      <div class="caixa">Proatividade</div>
+    </div>
+  </div>
+
+  <button class="seta" onclick="proxima()">❯</button>
+</section>
+
+    <section id="projetos" class="projetos">
+      <h2 class="projetos-titulo">Meus Projetos</h2>
+
+      <div class="projetos-caixa">
+        <div class="projetos-card">
+          <img src="images/projeto1.png" alt="Imagem do projeto 1" class="projetos-imagem" />
+          <div class="caixa-textos-projeto">
+            <h3 class="info-projetos">To-Do-List</h3>
+            <p class="paragrafo-projetos">
+              <strong>Descrição:</strong> Aplicação web desenvolvida para
+              gerenciar tarefas do dia a dia, permitindo adicionar e
+              remover itens de forma dinâmica.
+              <br />
+              <strong>Tecnologias utilizadas:</strong> HTML, CSS e JavaScript
+              (DOM Manipulation)
+              <br />
+              <strong>Link:</strong> Não possui demonstração online
+            </p>
+          </div>
+        </div>
+
+        <div class="projetos-card">
+          <img src="images/projeto2.png" alt="Imagem do projeto 2" class="projetos-imagem" />
+          <div class="caixa-textos-projeto">
+            <h3 class="info-projetos">Jogo da Velha (Tic-Tac-Toe)</h3>
+            <p class="paragrafo-projetos">
+              <strong>Descrição:</strong> Aplicação interativa do clássico jogo
+              da velha, desenvolvida com JavaScript, permitindo a alternância
+              entre jogadores, verificação de vitória e reinício da partida.
+              <br />
+              <strong>Tecnologias utilizadas:</strong> HTML, CSS e JavaScript
+              (lógica de jogo, eventos e manipulação do DOM)
+              <br />
+              <strong>Link:</strong> Não possui demonstração online
+            </p>
+          </div>
+        </div>
+
+        <div class="projetos-card">
+          <img src="images/projeto3.png" alt="Imagem do projeto 3" class="projetos-imagem" />
+          <div class="caixa-textos-projeto">
+            <h3 class="info-projetos">Confeitaria</h3>
+            <p class="paragrafo-projetos">
+              <strong>Descrição:</strong> Website desenvolvido para uma loja de
+              confeitaria, com foco na apresentação de produtos, organização
+              visual e experiência do usuário.
+              <br />
+              <strong>Tecnologias utilizadas:</strong> HTML e CSS (estruturação
+              semântica e estilização responsiva)
+              <br />
+              <strong>Link:</strong> Não possui demonstração online
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <h2 class="contato-titulo">Entre em Contato</h2>
+      <form
+        class="formulario-contato"
+        id="formulario"
+        onsubmit="enviarWhatsApp(event)"
+      >
+        <div class="grupo-form">
+          <input placeholder="Nome" class="campo-form" id="nome" />
+        </div>
+        <div class="grupo-form">
+          <textarea
+            class="campo-form"
+            placeholder="Digite a sua mensagem"
+            rows="4"
+            id="mensagem"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="botao-form">Enviar WhatsApp</button>
+      </form>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
